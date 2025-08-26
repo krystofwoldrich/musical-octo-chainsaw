@@ -12,6 +12,9 @@ import {
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
 
+// Uncomment this after the application first loads from the Metro Dev Server
+import 'non-existent-module'; // This is here to test Metro's handling of missing modules
+
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
 
